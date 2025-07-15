@@ -10,7 +10,7 @@
 ## 🚀 About Me
 
 - 🎓 **B.Tech Student** specializing in **Artificial Intelligence & Data Science**
-- 🌱 Currently exploring **Data Science** and **Full-Stack App Development**
+- 🌱 Currently exploring **Data Science** and **Full-Stack Development**
 - 💻 Building projects in **Web Development**, **Machine Learning**, and **Data Science**
 - 📍 Based in **Delhi, India**
 - 🎯 Passionate about leveraging AI and data to solve real-world problems
@@ -63,7 +63,6 @@
 - 🔍 **Data Science**: Exploring advanced analytics and statistical modeling
 - 🌐 **Full-Stack Development**: Building end-to-end web applications
 - 🤖 **Machine Learning**: Implementing ML algorithms and deep learning models
-- 📱 **Modern Web Technologies**: Staying updated with latest frameworks and tools
 
 ---
 
@@ -85,7 +84,6 @@
 - 🧠 Always eager to learn new technologies and frameworks
 - 🚀 Love working on challenging projects that make a difference
 - 📚 Constantly exploring the intersection of AI and real-world applications
-- 🎨 Enjoy creating intuitive and user-friendly interfaces
 
 ---
 
