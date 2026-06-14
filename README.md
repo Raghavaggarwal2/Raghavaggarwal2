@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Raghav Aggarwal</h1>
-<h3 align="center">B.Tech Student | AI & Data Science | Full-Stack Developer</h3>
+<h3 align="center">B.Tech Student | AI & Data Science | Generative AI Enthusiast</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Raghavaggarwal2&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -10,35 +10,50 @@
 ## 🚀 About Me
 
 - 🎓 **B.Tech Student** specializing in **Artificial Intelligence & Data Science**
-- 🌱 Currently exploring **Data Science** and **Full-Stack Development**
-- 💻 Building projects in **Web Development**, **Machine Learning**, and **Data Science**
+- 🌱 Currently exploring **Generative AI**, **Large Language Models**, and **Data Science**
+- 💻 Building projects in **Machine Learning**, **Generative AI**, and **Data Analytics**
 - 📍 Based in **Delhi, India**
-- 🎯 Passionate about leveraging AI and data to solve real-world problems
+- 🎯 Passionate about leveraging AI and data to solve real-world problems and build intelligent applications
 
 ---
 
 ## 🛠️ Tech Stack
 
-### **Frontend Development**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-### **Backend Development**
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-
-### **Database**
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### **Data Science & AI/ML**
+### **Programming Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+
+### **Data Science & Analytics**
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+### **Machine Learning & Deep Learning**
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+
+### **Generative AI & LLMs**
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+### **Database**
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### **Backend Development**
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+
+### **Tools & Platforms**
+![Jupyter](https://img.shields.io/badge/Jupyter-F37726?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
@@ -60,9 +75,10 @@
 
 ## 🎯 Current Focus
 
-- 🔍 **Data Science**: Exploring advanced analytics and statistical modeling
-- 🌐 **Full-Stack Development**: Building end-to-end web applications
-- 🤖 **Machine Learning**: Implementing ML algorithms and deep learning models
+- 🤖 **Generative AI**: Building LLM-powered applications and exploring prompt engineering
+- 📊 **Data Science**: Advanced analytics, statistical modeling, and data visualization
+- 🧠 **Deep Learning**: Implementing neural networks and exploring transformer architectures
+- 🔄 **AI Systems**: Building production-ready AI solutions with best practices
 
 ---
 
@@ -81,14 +97,14 @@
 
 ## 💡 Fun Facts
 
-- 🧠 Always eager to learn new technologies and frameworks
-- 🚀 Love working on challenging projects that make a difference
-- 📚 Constantly exploring the intersection of AI and real-world applications
+- 🧠 Passionate about understanding how LLMs work and exploring cutting-edge AI research
+- 🚀 Love building intelligent systems that can learn and adapt
+- 📚 Constantly exploring the latest advancements in AI and machine learning
 
 ---
 
 <div align="center">
-  <h3>✨ Thanks for visiting my profile! Let's connect and build something amazing together! ✨</h3>
+  <h3>✨ Thanks for visiting my profile! Let's build something intelligent together! ✨</h3>
 </div>
 
 ---
