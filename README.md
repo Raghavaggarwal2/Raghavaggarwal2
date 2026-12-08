@@ -13,7 +13,6 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=Raghavaggarwal2&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/badge/Location-Delhi%2C%20India-0e75b6?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/CGPA-9.4%2F10-28a745?style=flat-square" alt="CGPA" />
   <img src="https://img.shields.io/badge/Open%20To-SDE%20%2F%20Full--Stack%20Roles-FF6B6B?style=flat-square" alt="Open to work" />
 </p>
 
