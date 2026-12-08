@@ -67,11 +67,11 @@ Built a React-based interactive workspace with a FastAPI backend, integrating **
 ---
 
 ### 🔐 CRYPT X — Password Manager
-**React.js • Node.js • Tailwind CSS**
+**Flutter, Dart, AES-256 Encryption, Local Storage, Android SDK**
 
-A secure password manager to store usernames, passwords, and website URLs with edit, delete, and copy-to-clipboard features.
+Developed CryptX, a privacy-first, local-first mobile password manager featuring secure password storage and AES-256 encryption.
 
-Added password length validation and real-time feedback using **React Toastify** for a smooth user experience.
+Implemented password generation, secure local vault access, and credential management, prioritizing user privacy and offline accessibility.
 
 [📂 View on GitHub](https://github.com/Raghavaggarwal2/cryptx-website)
 
